@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="620.0" prefWidth="1100.0" stylesheets="@../resource/LaPatitaFelizCSS.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.antonytun.controller.ConsultaController">
+   <children>
+      <ImageView fitHeight="629.0" fitWidth="1108.0" layoutX="-8.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../image/FondoInterfaz.png" />
+         </image>
+      </ImageView>
+      <AnchorPane layoutX="24.0" layoutY="25.0" prefHeight="510.0" prefWidth="172.0">
+         <children>
+            <Button fx:id="btnNuevo" layoutX="14.0" layoutY="193.0" mnemonicParsing="false" onAction="#nuevo" prefHeight="62.0" prefWidth="122.0" text="AGREGAR">
+               <graphic>
+                  <ImageView fx:id="imgNuevo" fitHeight="63.0" fitWidth="46.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenAgregar.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font size="9.0" />
+               </font>
+               <styleClass>
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor3-hand" />
+                  <String fx:value="elemento" />
+               </styleClass>
+            </Button>
+            <Button fx:id="btnEliminar" layoutX="14.0" layoutY="264.0" mnemonicParsing="false" onAction="#eliminar" prefHeight="66.0" prefWidth="122.0" text="ELIMINAR">
+               <graphic>
+                  <ImageView fx:id="imgEliminar" fitHeight="132.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenEliminar.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font size="9.0" />
+               </font>
+               <styleClass>
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor3-hand" />
+                  <String fx:value="elemento" />
+               </styleClass>
+            </Button>
+            <Button fx:id="btnEditar" layoutX="14.0" layoutY="341.0" mnemonicParsing="false" onAction="#editar" prefHeight="69.0" prefWidth="122.0" text="EDITAR">
+               <graphic>
+                  <ImageView fx:id="imgEditar" fitHeight="68.0" fitWidth="53.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenEditar.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font size="9.0" />
+               </font>
+               <styleClass>
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor3-hand" />
+                  <String fx:value="elemento" />
+               </styleClass>
+            </Button>
+            <Button fx:id="btnReporte" layoutX="14.0" layoutY="424.0" mnemonicParsing="false" onAction="#generarReporte" prefHeight="72.0" prefWidth="122.0" text="REPORTE">
+               <graphic>
+                  <ImageView fx:id="imgReporte" fitHeight="105.0" fitWidth="56.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenReporte.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font size="9.0" />
+               </font>
+               <styleClass>
+                  <String fx:value="elemento" />
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor3-hand" />
+               </styleClass>
+            </Button>
+            <ImageView fitHeight="91.0" fitWidth="114.0" layoutX="30.0" layoutY="69.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/ImagenConsulta.png" />
+               </image>
+            </ImageView>
+            <Label layoutX="32.0" layoutY="160.0" text="CONSULTAS" textFill="WHITE">
+               <font>
+                  <Font name="System Bold Italic" size="15.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="102.0" fitWidth="122.0" layoutX="-12.0" layoutY="-29.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/LogoPatitaFeliz.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="169.0" layoutY="55.0" prefHeight="514.0" prefWidth="863.0">
+         <children>
+            <Text fill="WHITE" layoutX="33.0" layoutY="44.0" strokeType="OUTSIDE" strokeWidth="0.0" text="BIENVENIDO A LA INTERFAZ CONSULTAS!" wrappingWidth="301.228515625">
+               <font>
+                  <Font name="System Bold Italic" size="14.0" />
+               </font>
+            </Text>
+            <GridPane fx:id="grpFechaConsulta" layoutX="14.0" layoutY="58.0" prefHeight="139.0" prefWidth="853.0">
+              <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="120.00001525878906" minWidth="10.0" prefWidth="98.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="319.0" minWidth="10.0" prefWidth="231.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="133.0" minWidth="6.0" prefWidth="94.0" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="172.79997558593743" minWidth="0.0" prefWidth="152.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="114.4000244140625" minWidth="0.0" prefWidth="111.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="152.0" minWidth="0.0" prefWidth="150.0" />
+              </columnConstraints>
+              <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="20.0" minHeight="6.0" prefHeight="6.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="50.0" minHeight="10.0" prefHeight="50.0" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="51.0" minHeight="10.0" prefHeight="41.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="46.0" minHeight="10.0" prefHeight="28.0" vgrow="SOMETIMES" />
+              </rowConstraints>
+               <children>
+                  <Label text="Codigo Consulta" textFill="WHITE" GridPane.columnIndex="4" GridPane.rowIndex="3">
+                     <font>
+                        <Font name="System Bold Italic" size="10.0" />
+                     </font>
+                  </Label>
+                  <Label text="Observaciones" textFill="WHITE" GridPane.rowIndex="3">
+                     <font>
+                        <Font name="System Bold Italic" size="10.0" />
+                     </font>
+                     <padding>
+                        <Insets left="5.0" />
+                     </padding>
+                     <GridPane.margin>
+                        <Insets left="5.0" />
+                     </GridPane.margin>
+                  </Label>
+                  <Label text="Motivo" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold Italic" size="10.0" />
+                     </font>
+                  </Label>
+                  <Label text="Diagnostico" textFill="WHITE" GridPane.rowIndex="2">
+                     <font>
+                        <Font name="System Bold Italic" size="11.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="txtCodigoConsulta" editable="false" prefHeight="9.0" prefWidth="137.0" GridPane.columnIndex="5" GridPane.rowIndex="3">
+                     <GridPane.margin>
+                        <Insets top="5.0" />
+                     </GridPane.margin>
+                  </TextField>
+                  <TextField fx:id="txtObservaciones" editable="false" prefHeight="9.0" prefWidth="137.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                  <TextField fx:id="txtMotivo" editable="false" prefHeight="25.0" prefWidth="208.0" GridPane.columnIndex="1">
+                     <GridPane.margin>
+                        <Insets top="5.0" />
+                     </GridPane.margin>
+                  </TextField>
+                  <TextField fx:id="txtDiagnostico" editable="false" prefHeight="9.0" prefWidth="137.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                  <Label GridPane.columnIndex="2" GridPane.rowIndex="4" />
+                  <Label text="Codigo Veterinario" textFill="WHITE" GridPane.columnIndex="4">
+                     <font>
+                        <Font name="System Bold Italic" size="10.0" />
+                     </font>
+                     <padding>
+                        <Insets left="7.0" />
+                     </padding>
+                  </Label>
+                  <ComboBox fx:id="cmbCodigoVeterinario" prefWidth="150.0" GridPane.columnIndex="5" />
+                  <Label text="Codigo Mascota" textFill="WHITE" GridPane.columnIndex="4" GridPane.rowIndex="2">
+                     <font>
+                        <Font name="System Bold Italic" size="10.0" />
+                     </font>
+                     <padding>
+                        <Insets left="7.0" />
+                     </padding>
+                  </Label>
+                  <ComboBox fx:id="cmbCodigoMascota" prefWidth="150.0" GridPane.columnIndex="5" GridPane.rowIndex="2" />
+                  <Label text="Fecha de Consulta" textFill="WHITE" GridPane.columnIndex="2" GridPane.rowIndex="4">
+                     <font>
+                        <Font name="System Bold Italic" size="10.0" />
+                     </font>
+                  </Label>
+               </children>
+            </GridPane>
+            <TableView fx:id="tblConsultas" layoutX="114.0" layoutY="248.0" onMouseClicked="#seleccionarElemento" prefHeight="180.0" prefWidth="654.0">
+              <columns>
+                <TableColumn fx:id="colCodigoConsulta" prefWidth="36.0" text="Cod." />
+                <TableColumn fx:id="colFechaConsulta" prefWidth="108.0" text="Fecha Consulta" />
+                  <TableColumn fx:id="colMotivo" prefWidth="104.80001831054688" text="Motivo" />
+                  <TableColumn fx:id="colDiagnostico" prefWidth="85.60000610351562" text="Diagnostico" />
+                  <TableColumn fx:id="colObservaciones" prefWidth="101.0" text="Observaciones" />
+                  <TableColumn fx:id="colCodigoMascota" prefWidth="108.0" text="Cod.Mascota" />
+                  <TableColumn fx:id="colCodigoVeterinario" prefWidth="113.0" text="Cod.Veterinario" />
+              </columns>
+            </TableView>
+            <Text fill="WHITE" layoutX="22.0" layoutY="23.0" strokeType="OUTSIDE" strokeWidth="0.0" text="VETERINARIA LA PATITA FELIZ" wrappingWidth="393.130859375">
+               <font>
+                  <Font name="System Bold Italic" size="24.0" />
+               </font>
+            </Text>
+            <ImageView fitHeight="64.0" fitWidth="79.0" layoutX="826.0" layoutY="450.0" onMouseClicked="#ventanaModulos" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/FlechaVolver.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

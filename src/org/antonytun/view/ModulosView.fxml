@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="620.0" prefWidth="1100.0" stylesheets="@../resource/LaPatitaFelizCSS.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.antonytun.controller.ModulosController">
+   <children>
+      <ImageView fitHeight="629.0" fitWidth="1108.0" layoutX="-8.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../image/FondoInterfaz.png" />
+         </image>
+      </ImageView>
+      <AnchorPane layoutX="24.0" layoutY="25.0" prefHeight="510.0" prefWidth="172.0">
+         <children>
+            <ImageView fitHeight="102.0" fitWidth="122.0" layoutX="-12.0" layoutY="-29.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/LogoPatitaFeliz.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="155.0" layoutY="66.0" prefHeight="514.0" prefWidth="964.0">
+         <children>
+            <Text fill="WHITE" layoutX="33.0" layoutY="44.0" strokeType="OUTSIDE" strokeWidth="0.0" text="BIENVENIDO A LA INTERFAZ MÓDULOS!" wrappingWidth="301.228515625">
+               <font>
+                  <Font name="System Bold Italic" size="14.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" layoutX="22.0" layoutY="23.0" strokeType="OUTSIDE" strokeWidth="0.0" text="VETERINARIA LA PATITA FELIZ" wrappingWidth="393.130859375">
+               <font>
+                  <Font name="System Bold Italic" size="24.0" />
+               </font>
+            </Text>
+            <ImageView fitHeight="64.0" fitWidth="79.0" layoutX="838.0" layoutY="423.0" onMouseClicked="#menuPrincipal" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/FlechaVolver.png" />
+               </image>
+               <styleClass>
+                  <String fx:value="elemento" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor3-hand" />
+               </styleClass>
+            </ImageView>
+            <AnchorPane layoutX="-70.0" layoutY="58.0" onMouseClicked="#ventanaMascotas" prefHeight="118.0" prefWidth="102.0">
+               <children>
+                  <ImageView fitHeight="85.0" fitWidth="91.0" layoutX="2.0" layoutY="-5.0" onMouseClicked="#ventanaMascotas" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenMascota.png" />
+                     </image>
+                  </ImageView>
+                  <Label layoutX="14.0" layoutY="87.0" onMouseClicked="#ventanaMascotas" text="MASCOTAS" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold Italic" size="13.0" />
+                     </font>
+                  </Label>
+               </children>
+               <styleClass>
+                  <String fx:value="elemento" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor3-hand" />
+               </styleClass>
+            </AnchorPane>
+            <ImageView fitHeight="58.0" fitWidth="70.0" layoutX="386.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/ImagenOpciones.png" />
+               </image>
+            </ImageView>
+            <Text fill="WHITE" layoutX="462.0" layoutY="18.0" strokeType="OUTSIDE" strokeWidth="0.0" text="SELECCIONA A DONDE QUIERES DIRIGIRTE....!" wrappingWidth="326.228515625">
+               <font>
+                  <Font name="System Bold Italic" size="14.0" />
+               </font>
+            </Text>
+            <AnchorPane layoutX="81.0" layoutY="58.0" onMouseClicked="#ventanaConsultas" prefHeight="118.0" prefWidth="102.0">
+               <children>
+                  <ImageView fitHeight="85.0" fitWidth="91.0" layoutX="2.0" layoutY="-5.0" onMouseClicked="#ventanaConsultas" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenConsulta.png" />
+                     </image>
+                  </ImageView>
+                  <Label layoutX="14.0" layoutY="87.0" onMouseClicked="#ventanaConsultas" text="CONSULTAS" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold Italic" size="13.0" />
+                     </font>
+                  </Label>
+               </children>
+               <styleClass>
+                  <String fx:value="elemento" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor3-hand" />
+               </styleClass>
+            </AnchorPane>
+            <AnchorPane layoutX="203.0" layoutY="58.0" onMouseClicked="#ventanaTratamientos" prefHeight="118.0" prefWidth="102.0">
+               <children>
+                  <ImageView fitHeight="85.0" fitWidth="91.0" layoutX="2.0" layoutY="-5.0" onMouseClicked="#ventanaTratamientos" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenTratamientos.png" />
+                     </image>
+                  </ImageView>
+                  <Label layoutX="3.0" layoutY="84.0" onMouseClicked="#ventanaTratamientos" text="Tratamientos" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold Italic" size="13.0" />
+                     </font>
+                  </Label>
+               </children>
+               <styleClass>
+                  <String fx:value="elemento" />
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor3-hand" />
+               </styleClass>
+            </AnchorPane>
+            <AnchorPane layoutX="335.0" layoutY="58.0" onMouseClicked="#ventanaCitas" prefHeight="118.0" prefWidth="102.0">
+               <children>
+                  <ImageView fitHeight="85.0" fitWidth="91.0" layoutX="2.0" layoutY="-5.0" onMouseClicked="#ventanaCitas" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenCitas.png" />
+                     </image>
+                  </ImageView>
+                  <Label layoutX="29.0" layoutY="84.0" onMouseClicked="#ventanaCitas" text="Citas" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold Italic" size="14.0" />
+                     </font>
+                  </Label>
+               </children>
+               <styleClass>
+                  <String fx:value="elemento" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor3-hand" />
+               </styleClass>
+            </AnchorPane>
+            <AnchorPane layoutX="470.0" layoutY="58.0" onMouseClicked="#ventanaVacunaciones" prefHeight="118.0" prefWidth="102.0">
+               <children>
+                  <ImageView fitHeight="85.0" fitWidth="91.0" layoutX="2.0" layoutY="-5.0" onMouseClicked="#ventanaVacunaciones" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenVacunaciones.png" />
+                     </image>
+                  </ImageView>
+                  <Label layoutX="-1.0" layoutY="84.0" onMouseClicked="#ventanaVacunaciones" text="Vacunaciónes" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold Italic" size="14.0" />
+                     </font>
+                  </Label>
+               </children>
+               <styleClass>
+                  <String fx:value="elemento" />
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor3-hand" />
+               </styleClass>
+            </AnchorPane>
+            <AnchorPane layoutX="625.0" layoutY="58.0" onMouseClicked="#ventanaMedicamentos" prefHeight="118.0" prefWidth="102.0">
+               <children>
+                  <ImageView fitHeight="85.0" fitWidth="91.0" layoutX="2.0" layoutY="-5.0" onMouseClicked="#ventanaMedicamentos" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenMedicamentos.png" />
+                     </image>
+                  </ImageView>
+                  <Label layoutX="-1.0" layoutY="84.0" onMouseClicked="#ventanaMedicamentos" text="Medicamentos" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold Italic" size="14.0" />
+                     </font>
+                  </Label>
+               </children>
+               <styleClass>
+                  <String fx:value="elemento" />
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor3-hand" />
+               </styleClass>
+            </AnchorPane>
+            <AnchorPane layoutX="-70.0" layoutY="198.0" onMouseClicked="#ventanaRecetas" prefHeight="118.0" prefWidth="102.0">
+               <children>
+                  <ImageView fitHeight="85.0" fitWidth="91.0" layoutX="2.0" layoutY="-5.0" onMouseClicked="#ventanaRecetas" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenReceta.png" />
+                     </image>
+                  </ImageView>
+                  <Label layoutX="14.0" layoutY="87.0" onMouseClicked="#ventanaRecetas" text="RECETAS" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold Italic" size="13.0" />
+                     </font>
+                  </Label>
+               </children>
+               <styleClass>
+                  <String fx:value="elemento" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor3-hand" />
+               </styleClass>
+            </AnchorPane>
+            <AnchorPane layoutX="81.0" layoutY="198.0" onMouseClicked="#ventanaFacturas" prefHeight="118.0" prefWidth="102.0">
+               <children>
+                  <ImageView fitHeight="85.0" fitWidth="91.0" layoutX="2.0" layoutY="-5.0" onMouseClicked="#ventanaFacturas" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenFactura.png" />
+                     </image>
+                  </ImageView>
+                  <Label layoutX="14.0" layoutY="87.0" onMouseClicked="#ventanaFacturas" text="FACTURAS" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold Italic" size="13.0" />
+                     </font>
+                  </Label>
+               </children>
+               <styleClass>
+                  <String fx:value="elemento" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor3-hand" />
+               </styleClass>
+            </AnchorPane>
+            <AnchorPane layoutX="219.0" layoutY="198.0" onMouseClicked="#ventanaCompras" prefHeight="118.0" prefWidth="102.0">
+               <children>
+                  <ImageView fitHeight="85.0" fitWidth="91.0" layoutX="2.0" layoutY="-5.0" onMouseClicked="#ventanaCompras" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenCompras.png" />
+                     </image>
+                  </ImageView>
+                  <Label layoutX="14.0" layoutY="87.0" onMouseClicked="#ventanaCompras" text="COMPRAS" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold Italic" size="13.0" />
+                     </font>
+                  </Label>
+               </children>
+               <styleClass>
+                  <String fx:value="elemento" />
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="cursor2-hand" />
+                  <String fx:value="cursor3-hand" />
+               </styleClass>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="494.0" prefWidth="600.0" styleClass="elemento" stylesheets="@../resource/LaPatitaFelizCSS.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Pane layoutX="-4.0" prefHeight="494.0" prefWidth="302.0" styleClass="root" stylesheets="@../resource/LaPatitaFelizCSS.css">
+         <children>
+            <ImageView fx:id="imgLogo" fitHeight="314.0" fitWidth="260.0" layoutX="21.0" layoutY="153.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/LogoPatitaFeliz.png" />
+               </image>
+            </ImageView>
+         </children>
+      </Pane>
+      <Pane layoutX="298.0" layoutY="-7.0" prefHeight="503.0" prefWidth="302.0" styleClass="separator-menu-item" stylesheets="@../resource/LaPatitaFelizCSS.css">
+         <children>
+            <ImageView fx:id="imgLogin" fitHeight="150.0" fitWidth="200.0" layoutX="77.0" layoutY="50.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/ImagenLogin.png" />
+               </image>
+            </ImageView>
+            <Text fill="WHITE" layoutX="98.0" layoutY="219.0" strokeType="OUTSIDE" strokeWidth="0.0" text="USER LOGIN" wrappingWidth="107.228515625">
+               <font>
+                  <Font name="System Bold Italic" size="17.0" />
+               </font>
+            </Text>
+            <TextField fx:id="txtUsuario" layoutX="73.0" layoutY="255.0" prefHeight="35.0" prefWidth="189.0" promptText="UserName" style="-fx-background-color: transparent; -fx-border-color: #ffffff; -fx-border-image-width: 2px;">
+               <font>
+                  <Font name="Gill Sans MT" size="13.0" />
+               </font>
+            </TextField>
+            <TextField fx:id="txtPassword" layoutX="73.0" layoutY="315.0" prefHeight="35.0" prefWidth="189.0" promptText="Password" style="-fx-background-color: transparent; -fx-border-color: #ffffff; -fx-border-image-width: 2px;">
+               <font>
+                  <Font name="Gill Sans MT" size="13.0" />
+               </font>
+            </TextField>
+            <ImageView fitHeight="63.0" fitWidth="65.0" layoutX="14.0" layoutY="223.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/ImagenUsuario2.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="55.0" fitWidth="63.0" layoutX="18.0" layoutY="295.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/ImagenPassword.png" />
+               </image>
+            </ImageView>
+            <Button fx:id="btnLogin" layoutX="93.0" layoutY="374.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="150.0" stylesheets="@../resource/LaPatitaFelizCSS.css" text="Login">
+               <graphic>
+                  <ImageView fx:id="imgEntrar" fitHeight="45.0" fitWidth="52.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/ImagenEntrar.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <styleClass>
+                  <String fx:value="cursor-hand" />
+                  <String fx:value="elemento" />
+                  <String fx:value="cursor3-hand" />
+                  <String fx:value="cursor2-hand" />
+               </styleClass>
+            </Button>
+            <Hyperlink fx:id="lblRegistro" layoutX="123.0" layoutY="437.0" text="Registrese aquí" />
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="ReporteClientes" language="groovy" pageWidth="750" pageHeight="800" columnWidth="710" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="8aee41da-1ef7-4587-a817-8bd2a1705a0a">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString>
+		<![CDATA[call sp_ListarClientes]]>
+	</queryString>
+	<field name="codigoCliente" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nombreCliente" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="apellidoCliente" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="telefonoCliente" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="direccionCliente" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="correoCliente" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="fechaRegistro" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band height="752" splitType="Stretch">
+			<image scaleImage="FillFrame">
+				<reportElement x="0" y="0" width="710" height="752" uuid="1abe8d37-a224-4017-a0ce-3c61c56ee70f"/>
+				<imageExpression><![CDATA["C:\\Users\\Informatica\\Documents\\NetBeansProjects\\LaPatitaFeliz.2\\src\\org\\antonytun\\image\\Hoja Membretada.png"]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="80" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="60" width="61" height="20" uuid="205479b6-3c99-47c3-94e6-a2bfb4a2e64c"/>
+				<text><![CDATA[Cod.Cliente]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="79" y="60" width="68" height="20" uuid="fdf1c0bb-da22-4d97-8699-94bb022490cb"/>
+				<text><![CDATA[Nombre]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="164" y="60" width="79" height="20" uuid="107e535c-4279-4386-b4dd-b8b99176273b"/>
+				<text><![CDATA[Apellido]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="269" y="60" width="75" height="20" uuid="c38211ff-06bf-404d-8a6f-bd09f548c70a"/>
+				<text><![CDATA[telefonoCliente]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="356" y="60" width="100" height="20" uuid="e42b3030-5bf3-4051-9cd6-7ffe69e7658a"/>
+				<text><![CDATA[direccionCliente]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="475" y="60" width="68" height="20" uuid="2226fe3e-6b44-4e25-bbeb-9432d2f1e94e"/>
+				<text><![CDATA[correoCliente]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="610" y="60" width="100" height="20" uuid="5b6d5c4a-c355-4a66-86ac-7447ad520518"/>
+				<text><![CDATA[fechaRegistro]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="83" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="30" width="46" height="20" uuid="d2b615bd-d64e-4dda-ba32-1feb575950bb"/>
+				<textFieldExpression><![CDATA[$F{codigoCliente}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="79" y="30" width="52" height="20" uuid="9fece113-41d8-422a-b20d-ab67476b36b4"/>
+				<textFieldExpression><![CDATA[$F{nombreCliente}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="164" y="30" width="79" height="20" uuid="fc906cef-369d-4ab2-bad6-67331a0dcc4c"/>
+				<textFieldExpression><![CDATA[$F{apellidoCliente}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="269" y="30" width="75" height="20" uuid="6b1c4e90-546c-465a-9030-af537f2e12d5"/>
+				<textFieldExpression><![CDATA[$F{telefonoCliente}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="356" y="30" width="100" height="20" uuid="2672cf95-c646-4876-aa7d-d201dbcc86bc"/>
+				<textFieldExpression><![CDATA[$F{direccionCliente}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="475" y="30" width="97" height="20" uuid="f267bc53-b418-425e-ab80-8f2354072c40"/>
+				<textFieldExpression><![CDATA[$F{correoCliente}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="610" y="30" width="100" height="20" uuid="67187b07-a573-4b1a-80fd-76cd5467a0dd"/>
+				<textFieldExpression><![CDATA[$F{fechaRegistro}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+</jasperReport>
